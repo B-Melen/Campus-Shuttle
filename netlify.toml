@@ -1,0 +1,8 @@
+# The app (Vite + React, npm) lives in the accessible-campus-shuttle/ subfolder.
+[build]
+  base = "accessible-campus-shuttle"
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
